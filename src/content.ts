@@ -16,6 +16,7 @@ export interface Project {
   image: string
   imageAlt: string
   demo: string
+  autoplayDemo?: boolean
   stack: string[]
   libraries: string[]
   frameworks: string[]
@@ -96,7 +97,8 @@ export const projects: Project[] = [
       "I integrated the building detection and anomaly assessment stages. RemoteCLIP screens each image pair for relevance and visibility. Tiled OWLv2 detection locates buildings in the earlier image, overlapping detections are filtered by confidence, and SAM 2 outlines the roofs.",
       "AnomalyDINO compares corresponding building crops. Its scores are projected back onto the later image as roof-masked heatmaps. Shared run IDs, image hashes, and JSON reports tie each result to its inputs. Confirming how well the scores indicate damage requires validation against labeled examples.",
     ],
-    image: '/media/study-2.png', imageAlt: 'Three-dimensional wireframe terrain', demo: '/media/demo/demo.webm',
+    image: '/media/demo/l12demomvp-cover.webp', imageAlt: 'Satellite image with a damage heatmap highlighting individual roofs',
+    demo: '/media/demo/l12demomvp.mp4', autoplayDemo: true,
     stack: ["Python"], libraries: ["OpenCLIP", "Hugging Face Transformers", "OpenCV", "NumPy", "Pillow"],
     frameworks: ["PyTorch", "Anomalib"], tools: ["RemoteCLIP", "OWLv2", "SAM 2", "AnomalyDINO"],
   },

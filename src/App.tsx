@@ -110,7 +110,8 @@ function ProjectPage({ project }: { project: Project }) {
     <h1>{project.title}</h1></div>
     {project.demo.endsWith('.gif')
       ? <img className="project-demo" src={project.demo} alt={project.title + ' demo'} />
-      : <video className="project-demo" controls playsInline preload="none" poster={project.image} src={project.demo} aria-label={project.title + ' demo video'} />}
+      : <video className="project-demo" controls playsInline autoPlay={project.autoplayDemo} muted={project.autoplayDemo}
+        preload="none" poster={project.image} src={project.demo} aria-label={project.title + ' demo video'} />}
     <section><SectionTitle label="Description" icon="file" />{project.description.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</section>
     <div className="detail-grid">{([
       ['Tech stack', 'layers', project.stack], ['Libraries', 'library', project.libraries],
