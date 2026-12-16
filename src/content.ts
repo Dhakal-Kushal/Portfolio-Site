@@ -25,17 +25,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: "productivity-suite", title: "Team 15 Study App",
-    summary: "A web and mobile planner pairs a study timer with session notes and a calendar for scheduling future notes.",
-    description: [
-      "I connected the React account and note screens to the Express API, including token storage and authenticated requests. I also added date and time selection so students could schedule a note from the calendar.",
-      "I built the GitHub Actions workflow that compiles the web client, transfers the application over SSH, and reloads the deployment with PM2 and Nginx. Teammates built the Flutter screens, account recovery and verification flows, and API tests.",
-    ],
-    image: '/media/study-1.png', imageAlt: 'Isometric study of stacked cubes', demo: '/media/demo/demo.webm',
-    stack: ["TypeScript", "Node.js", "MongoDB", "Dart"], libraries: ["React", "bcrypt", "Supertest"],
-    frameworks: ["Express", "Flutter", "Bootstrap"], tools: ["Vite", "GitHub Actions", "Nginx", "PM2", "Jest"],
-  },
-  {
     slug: "ar-visualization", title: "OpenAR",
     summary: "Point a webcam at a reference image and OpenAR draws a 3D model over it. The model follows the image as it moves or tilts.",
     description: [
@@ -67,28 +56,6 @@ export const projects: Project[] = [
     image: '/media/demo/hotkey-monitor-cover.webp', imageAlt: 'Hotkey Monitor showing three shortcut counts in a bar chart', demo: '/media/demo/hotkeydemo.gif',
     stack: ["C", "Windows", "SQLite"], libraries: ["Win32 API", "Windows GDI"],
     frameworks: [], tools: ["MinGW-w64", "GCC"],
-  },
-  {
-    slug: "claude-claude-fruit", title: "ClaudeClaudeFruit",
-    summary: "This hands-free mouse prototype maps webcam gaze to cursor movement. A left wink clicks once, a right wink double-clicks, and blinking both eyes pauses movement.",
-    description: [
-      "I implemented the threaded mouse controller and gaze mapper. The mapper uses iris position relative to each eye, piecewise affine calibration, Kalman smoothing, and head-pose compensation. The controller accounts for Windows display scaling and freezes the cursor when tracking drops.",
-      "The team built a six-step calibration followed by a separate eight-target check. It reports median and 90th-percentile cursor error, directional bias, and jitter so users can evaluate a session before reusing a profile with compatible camera and display settings.",
-    ],
-    image: '/media/study-2.png', imageAlt: 'Three-dimensional wireframe terrain', demo: '/media/demo/demo.webm',
-    stack: ["Python"], libraries: ["MediaPipe Face Mesh", "OpenCV", "NumPy", "mouse"],
-    frameworks: ["Tkinter", "CustomTkinter"], tools: [],
-  },
-  {
-    slug: "greenlp", title: "GreeNLP",
-    summary: "GreeNLP estimates a prompt’s relative compute intensity from its token count, wording, and selected model class. It flags open-ended requests and suggests edits directly in the browser.",
-    description: [
-      "I built a client-side scoring pipeline that combines tokenization, model-class baselines, and rules for wording such as requests for exhaustive answers. Users can apply a suggested rewrite and score the revised prompt.",
-      "After 50 scored prompts, the app can fit a local least-squares model using previously predicted output lengths. IndexedDB stores the history and coefficients, with options to export or clear the data. The score is a relative estimate without measured energy or model-output data.",
-    ],
-    image: '/media/study-4.png', imageAlt: 'Twisted wireframe ring', demo: '/media/demo/demo.webm',
-    stack: ["JavaScript", "CSS", "IndexedDB"], libraries: ["React", "gpt-tokenizer"],
-    frameworks: [], tools: ["Vite"],
   },
   {
     slug: "satellite-damage-assessment", title: "L12DemoMVP",
